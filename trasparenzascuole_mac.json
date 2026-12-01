@@ -1,5 +1,7 @@
 {
- "aggiornato": "2026-12-01T03:24:40",
- "errori": [],
+ "aggiornato": "2026-12-01T08:20:52",
+ "errori": [
+  "Bloccato da WAF Cloudflare su 6 scuole: 2 C.D. \"PROF. ARC. CAPUTI\", 1 C.D. \"DE AMICIS\" (TRANI), 2 C.D. \"MONS. PETRONELLI\", I.C. \"GIOVANNI XXIII-G.PASCOLI\", I.C. \"MUSTI - DIMICCOLI\", I.C. \"ROCCA-BOVIO-PALUMBO-D'ANN"
+ ],
  "interpelli": []
 }
