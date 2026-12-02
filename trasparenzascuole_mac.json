@@ -1,28 +1,7 @@
 {
- "aggiornato": "2026-12-02T05:12:06",
+ "aggiornato": "2026-12-02T11:04:02",
  "errori": [
-  "Bloccato da WAF Cloudflare su 2 scuole: 2 C.D. \"PROF. ARC. CAPUTI\", 1 C.D. \"DE AMICIS\" (TRANI)"
+  "Bloccato da WAF Cloudflare su 2 scuole: I.C. \"MUSTI - DIMICCOLI\", I.C. \"ROCCA-BOVIO-PALUMBO-D'ANN"
  ],
- "interpelli": [
-  {
-   "testo": "Nuova pubblicazione 0000172 Pubblicato in data 30/11/2026 Protocollo 0005717/U del 30/11/2026 1 Oggetto: INTERPELLO_GRADUATORIA_EEEE.pdf 30/11/2026 16/12/2026 Graduatorie Dettagli",
-   "title": "[I.C. \"GIOVANNI XXIII-G.PASCOLI\"] INTERPELLO_GRADUATORIA_EEEE.pdf",
-   "link": "https://www.trasparenzascuole.it/Public/APDPublic_ExtV2.aspx?CF=90091020728#atto-afad86d9-50f9-41d4-bedb-daddcf52c1d5",
-   "tipo": "POSTO COMUNE PRIMARIA (EEEE)",
-   "scadenza": "",
-   "source": "trasparenzascuole_albo",
-   "stable_id": "206c6f8345faf422a644058170f6f740a19e60683d36f1b4c1e4a970671edb5d",
-   "data_rilevamento": "2026-12-02T05:00:32.901729"
-  },
-  {
-   "testo": "0000107 Pubblicato in data 17/11/2026 Protocollo 0007013/U del 17/11/2026 1 Oggetto: Avviso_interpello_primaria_EEEE_(1).pdf 17/11/2026 03/12/2026 Avvisi Dettagli",
-   "title": "[I.C. \"MUSTI - DIMICCOLI\"] Avviso_interpello_primaria_EEEE_(1).pdf",
-   "link": "https://www.trasparenzascuole.it/Public/APDPublic_ExtV2.aspx?CF=90091130725#atto-909b4160-f903-467f-ab35-14a9f8973267",
-   "tipo": "POSTO COMUNE PRIMARIA (EEEE)",
-   "scadenza": "",
-   "source": "trasparenzascuole_albo",
-   "stable_id": "f51f26f846db634516d0876b2b8e1d367fae7b1c7178ae2f6041826cc46bc6ba",
-   "data_rilevamento": "2026-12-02T05:00:47.645305"
-  }
- ]
+ "interpelli": []
 }
