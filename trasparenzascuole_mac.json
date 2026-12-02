@@ -1,5 +1,7 @@
 {
- "aggiornato": "2026-12-02T16:58:49",
- "errori": [],
+ "aggiornato": "2026-12-02T18:03:59",
+ "errori": [
+  "Bloccato da WAF Cloudflare su 1 scuole: 2 C.D. \"MONS. PETRONELLI\""
+ ],
  "interpelli": []
 }
