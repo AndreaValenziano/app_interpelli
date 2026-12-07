@@ -1,5 +1,7 @@
 {
- "aggiornato": "2026-12-07T14:56:11",
- "errori": [],
+ "aggiornato": "2026-12-07T15:29:02",
+ "errori": [
+  "Bloccato da WAF Cloudflare su 1 scuole: I.C. \"MUSTI - DIMICCOLI\""
+ ],
  "interpelli": []
 }
