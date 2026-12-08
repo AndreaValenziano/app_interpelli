@@ -1,6 +1,8 @@
 {
- "aggiornato": "2026-12-08T07:58:23",
- "errori": [],
+ "aggiornato": "2026-12-08T17:29:19",
+ "errori": [
+  "Bloccato da WAF Cloudflare su 1 scuole: 2 C.D. \"PROF. ARC. CAPUTI\""
+ ],
  "interpelli": [
   {
    "testo": "0000172 Pubblicato in data 30/11/2026 Protocollo 0005717/U del 30/11/2026 1 Oggetto: INTERPELLO_GRADUATORIA_EEEE.pdf 30/11/2026 16/12/2026 Graduatorie Dettagli",
@@ -10,7 +12,7 @@
    "scadenza": "",
    "source": "trasparenzascuole_albo",
    "stable_id": "206c6f8345faf422a644058170f6f740a19e60683d36f1b4c1e4a970671edb5d",
-   "data_rilevamento": "2026-12-08T07:57:52.527367"
+   "data_rilevamento": "2026-12-08T17:08:02.325092"
   }
  ]
 }
