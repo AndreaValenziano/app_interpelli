@@ -1,5 +1,7 @@
 {
- "aggiornato": "2026-12-10T10:32:51",
- "errori": [],
+ "aggiornato": "2026-12-10T11:05:19",
+ "errori": [
+  "Bloccato da WAF Cloudflare su 6 scuole: 2 C.D. \"PROF. ARC. CAPUTI\", I.C. \"GIOVANNI XXIII-G.PASCOLI\", I.C. \"MUSTI - DIMICCOLI\", I.C. \"ROCCA-BOVIO-PALUMBO-D'ANN, I.C. DON MILANI-GARIBALDI-LEONE, IC DON P. UVA-BATTISTI-FERRARIS"
+ ],
  "interpelli": []
 }
