@@ -1,5 +1,7 @@
 {
- "aggiornato": "2026-12-11T16:49:51",
- "errori": [],
+ "aggiornato": "2026-12-11T17:55:11",
+ "errori": [
+  "Bloccato da WAF Cloudflare su 1 scuole: 1 C.D. \"DE AMICIS\" (TRANI)"
+ ],
  "interpelli": []
 }
