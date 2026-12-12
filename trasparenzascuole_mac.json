@@ -1,5 +1,7 @@
 {
- "aggiornato": "2026-12-12T13:26:26",
- "errori": [],
+ "aggiornato": "2026-12-12T13:59:36",
+ "errori": [
+  "Bloccato da WAF Cloudflare su 1 scuole: IC DON P. UVA-BATTISTI-FERRARIS"
+ ],
  "interpelli": []
 }
