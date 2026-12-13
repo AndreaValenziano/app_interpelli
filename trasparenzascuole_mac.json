@@ -1,5 +1,7 @@
 {
- "aggiornato": "2026-12-13T10:11:58",
- "errori": [],
+ "aggiornato": "2026-12-13T10:44:43",
+ "errori": [
+  "Bloccato da WAF Cloudflare su 1 scuole: I.C. \"ROCCA-BOVIO-PALUMBO-D'ANN"
+ ],
  "interpelli": []
 }
