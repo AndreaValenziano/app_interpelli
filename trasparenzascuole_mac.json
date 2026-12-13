@@ -1,26 +1,7 @@
 {
- "aggiornato": "2026-12-13T05:38:02",
- "errori": [],
- "interpelli": [
-  {
-   "testo": "Nuova pubblicazione 0000337 Pubblicato in data 11/12/2026 Protocollo 6089 del 11/12/2026 3 Oggetto: Interpello_nazionale_per_selezione_di_personale_docente_di_scuola_infanzia_per_supplenza_breve_e_saltuaria_su_posto_sostegno_(ADAA).pdf 11/12/2026 26/12/2026 Aggiornamento formazione Dettagli",
-   "title": "[1 C.D. \"DE AMICIS\" (TRANI)] Interpello_nazionale_per_selezione_di_personale_docente_di_scuola_infanzia_per_supplenza_breve_e_sal",
-   "link": "https://www.trasparenzascuole.it/Public/APDPublic_ExtV2.aspx?CF=83002530729#atto-6177822c-8f32-4aa3-b364-be06270d6d04",
-   "tipo": "SOSTEGNO INFANZIA (ADAA)",
-   "scadenza": "",
-   "source": "trasparenzascuole_albo",
-   "stable_id": "ab8906e1a0bc953379158be426d44061467d20dcaac28657337dc814844f005e",
-   "data_rilevamento": "2026-12-13T05:10:44.695097"
-  },
-  {
-   "testo": "0000172 Pubblicato in data 30/11/2026 Protocollo 0005717/U del 30/11/2026 1 Oggetto: INTERPELLO_GRADUATORIA_EEEE.pdf 30/11/2026 16/12/2026 Graduatorie Dettagli",
-   "title": "[I.C. \"GIOVANNI XXIII-G.PASCOLI\"] INTERPELLO_GRADUATORIA_EEEE.pdf",
-   "link": "https://www.trasparenzascuole.it/Public/APDPublic_ExtV2.aspx?CF=90091020728#atto-afad86d9-50f9-41d4-bedb-daddcf52c1d5",
-   "tipo": "POSTO COMUNE PRIMARIA (EEEE)",
-   "scadenza": "",
-   "source": "trasparenzascuole_albo",
-   "stable_id": "206c6f8345faf422a644058170f6f740a19e60683d36f1b4c1e4a970671edb5d",
-   "data_rilevamento": "2026-12-13T05:10:58.649127"
-  }
- ]
+ "aggiornato": "2026-12-13T08:02:35",
+ "errori": [
+  "Bloccato da WAF Cloudflare su 2 scuole: 2 C.D. \"PROF. ARC. CAPUTI\", I.C. \"GIOVANNI XXIII-G.PASCOLI\""
+ ],
+ "interpelli": []
 }
