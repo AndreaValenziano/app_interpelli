@@ -1,0 +1,195 @@
+{
+  "run": {
+    "number": "4737",
+    "id": "49996896267",
+    "attempt": "1",
+    "event": "workflow_dispatch",
+    "url": "https://github.com/AndreaValenziano/app_interpelli/actions/runs/49996896267",
+    "started_at": "2026-12-17T07:01:25.122051",
+    "ended_at": "2026-12-17T07:03:17.186415"
+  },
+  "summary": {
+    "fetched_total": 14,
+    "notified": 0,
+    "already_seen": 4,
+    "expired": 4,
+    "wrong_codes": 6,
+    "by_source": {
+      "argo_albo": 13,
+      "trasparenzascuole_albo": 1
+    },
+    "source_errors": 1
+  },
+  "source_errors": {
+    "istruzionebat_html": [
+      "Errore: HTTPSConnectionPool(host='www.istruzionebat.it', port=443): Max retries exceeded with url: /interpelli/a-s-2025-2026/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.istruzionebat.it', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+    ]
+  },
+  "notified": [],
+  "already_seen": [
+    {
+      "status": "already_seen",
+      "source": "argo_albo",
+      "title": "[I.C. 'FOSC-DE MUR LOMAN-MAZZIN'] Determina per individuazione docente per conferimento supplenza dal primo giorno di assenza del tito",
+      "link": "https://www.portaleargo.it/albopretorio/online/#/SC27240/atti/4796157",
+      "tipo": "SOSTEGNO PRIMARIA",
+      "scadenza": "",
+      "stable_id": "9abe2b999f5ab0caffa8c43ce9d61c3ce13721cd8d954b239fe883ea3eda1462",
+      "data_rilevamento": "2026-12-17T07:02:35.671887",
+      "testo": "Determina per individuazione docente per conferimento supplenza dal primo giorno di assenza del titolare tramite Interpello, posto sostegno di scuola primaria."
+    },
+    {
+      "status": "already_seen",
+      "source": "argo_albo",
+      "title": "[I.C. MARCON-CAREL-LOSIT-BOVIO] 2 Interpello per individuazione di un docente di Infanzia Posto Comune per una supplenza fino al 18/",
+      "link": "https://www.portaleargo.it/albopretorio/online/#/SC27372/atti/4844061",
+      "tipo": "INFANZIA",
+      "scadenza": "",
+      "stable_id": "ccfb320b18d1c9a1a20649a5d99fd87f10c127384933e8ec5d7685515c075c34",
+      "data_rilevamento": "2026-12-17T07:02:37.822028",
+      "testo": "2 Interpello per individuazione di un docente di Infanzia Posto Comune per una supplenza fino al 18/12/2026"
+    },
+    {
+      "status": "already_seen",
+      "source": "argo_albo",
+      "title": "[I.C. MARCON-CAREL-LOSIT-BOVIO] Interpello per individuazione di un docente di Infanzia Posto Comune per una supplenza fino al 18/12",
+      "link": "https://www.portaleargo.it/albopretorio/online/#/SC27372/atti/4842364",
+      "tipo": "INFANZIA",
+      "scadenza": "",
+      "stable_id": "704342e39acc8ff8dd3ddb0c41536efb7efdb1da3b43ecb23841f84fff7cc5e5",
+      "data_rilevamento": "2026-12-17T07:02:38.259583",
+      "testo": "Interpello per individuazione di un docente di Infanzia Posto Comune per una supplenza fino al 18/12/2026"
+    },
+    {
+      "status": "already_seen",
+      "source": "trasparenzascuole_albo",
+      "title": "[1 C.D. \"DE AMICIS\" (TRANI)] Interpello_nazionale_per_selezione_di_personale_docente_di_scuola_infanzia_per_supplenza_breve_e_sal",
+      "link": "https://www.trasparenzascuole.it/Public/APDPublic_ExtV2.aspx?CF=83002530729#atto-6177822c-8f32-4aa3-b364-be06270d6d04",
+      "tipo": "SOSTEGNO INFANZIA (ADAA)",
+      "scadenza": "",
+      "stable_id": "ab8906e1a0bc953379158be426d44061467d20dcaac28657337dc814844f005e",
+      "data_rilevamento": "2026-12-17T05:39:06.023532",
+      "testo": "0000337 Pubblicato in data 11/12/2026 Protocollo 6089 del 11/12/2026 3 Oggetto: Interpello_nazionale_per_selezione_di_personale_docente_di_scuola_infanzia_per_supplenza_breve_e_saltuaria_su_posto_sostegno_(ADAA).pdf 11/12/2026 26/12/2026 Aggiornamento formazione Dettagli"
+    }
+  ],
+  "expired": [
+    {
+      "status": "expired",
+      "source": "argo_albo",
+      "title": "[6 C.D. \"GIRONDI\"] Interpello nazionale per n. 1 supplenza su classe di concorso AAAA Posto Comune Sc. Infanzia",
+      "link": "https://www.portaleargo.it/albopretorio/online/#/SE6206/atti/4809020",
+      "tipo": "POSTO COMUNE INFANZIA (AAAA)",
+      "scadenza": "30/11/2026",
+      "stable_id": "6b5cf71997beaed6129e1afea3a4594ca9e06c5d035f4ce220bfec97f178a3bd",
+      "data_rilevamento": "2026-12-17T07:02:30.405063",
+      "testo": "Interpello nazionale per n. 1 supplenza su classe di concorso AAAA Posto Comune Sc. Infanzia"
+    },
+    {
+      "status": "expired",
+      "source": "argo_albo",
+      "title": "[I.C. 'FOSC-DE MUR LOMAN-MAZZIN'] Interpello per supplenza su classe di concorso EEEE – posto comune di Scuola Primaria.",
+      "link": "https://www.portaleargo.it/albopretorio/online/#/SC27240/atti/4762197",
+      "tipo": "POSTO COMUNE PRIMARIA (EEEE)",
+      "scadenza": "10/11/2026",
+      "stable_id": "349622ee9384992153e33def4f4f41731d3361b7d2e71a6c8c736991c09af04c",
+      "data_rilevamento": "2026-12-17T07:02:36.179018",
+      "testo": "Interpello per supplenza su classe di concorso EEEE – posto comune di Scuola Primaria."
+    },
+    {
+      "status": "expired",
+      "source": "argo_albo",
+      "title": "[I.C. \"IANNUZZI-MONS. DI DONNA\"] INTERPELLO SU N. 4 POSTI NELLA SCUOLA PRIMARIA DI CUI 3 AL TERMINE DELLE LEZIONI N.1 DI SUPPLENZA BR",
+      "link": "https://www.portaleargo.it/albopretorio/online/#/SC27353/atti/4759301",
+      "tipo": "POSTO COMUNE PRIMARIA (EEEE)",
+      "scadenza": "07/11/2026",
+      "stable_id": "2fc1fbb5fcf56bfe5c42dec120e733a936fb89bc663acd340973b7c4cc0698e7",
+      "data_rilevamento": "2026-12-17T07:02:42.471375",
+      "testo": "INTERPELLO SU N. 4 POSTI NELLA SCUOLA PRIMARIA DI CUI 3 AL TERMINE DELLE LEZIONI N.1 DI SUPPLENZA BREVE E SALTUARIA. EEEE"
+    },
+    {
+      "status": "expired",
+      "source": "argo_albo",
+      "title": "[I.C. \"R. COTUGNO\"] INTERPELLO NAZIONALE per individuazione/reclutamento personale docente, ai sensi dell’art. 14 O.M. 2",
+      "link": "https://www.portaleargo.it/albopretorio/online/#/SC29433/atti/4792733",
+      "tipo": "POSTO COMUNE PRIMARIA (EEEE)",
+      "scadenza": "21/11/2026",
+      "stable_id": "33b6e36cb6bcfd6a32cfa5903a34965e1fcbe4abbf61505626a9baf4a1faa6c9",
+      "data_rilevamento": "2026-12-17T07:02:52.233401",
+      "testo": "INTERPELLO NAZIONALE per individuazione/reclutamento personale docente, ai sensi dell’art. 14 O.M. 27/2026 – Supplenza breve e saltuaria. EEEE"
+    }
+  ],
+  "wrong_codes": [
+    {
+      "status": "wrong_codes",
+      "source": "argo_albo",
+      "title": "[I.C. 'FOSC-DE MUR LOMAN-MAZZIN'] GRADUATORIA DEFINITIVA INTERPELLO PROT. 9245 del 23/11/2026 - aspiranti disponibili per supplenze fi",
+      "link": "https://www.portaleargo.it/albopretorio/online/#/SC27240/atti/4822037",
+      "tipo": "",
+      "scadenza": "",
+      "stable_id": "",
+      "data_rilevamento": "2026-12-17T07:02:34.484458",
+      "testo": "GRADUATORIA DEFINITIVA INTERPELLO PROT. 9245 del 23/11/2026 - aspiranti disponibili per supplenze fino a 10 giorni – SCUOLA PRIMARIA ADEE EEEE",
+      "rejection_reason": "codici_non_target"
+    },
+    {
+      "status": "wrong_codes",
+      "source": "argo_albo",
+      "title": "[I.C. 'FOSC-DE MUR LOMAN-MAZZIN'] GRADUATORIA DEFINITIVA INTERPELLO PROT. 9245 del 23/11/2026 - aspiranti disponibili per supplenze fi",
+      "link": "https://www.portaleargo.it/albopretorio/online/#/SC27240/atti/4822033",
+      "tipo": "",
+      "scadenza": "",
+      "stable_id": "",
+      "data_rilevamento": "2026-12-17T07:02:34.983339",
+      "testo": "GRADUATORIA DEFINITIVA INTERPELLO PROT. 9245 del 23/11/2026 - aspiranti disponibili per supplenze fino a 10 giorni – SCUOLA DELL'INFANZIA ADEE EEEE",
+      "rejection_reason": "codici_non_target"
+    },
+    {
+      "status": "wrong_codes",
+      "source": "argo_albo",
+      "title": "[I.C. 'FOSC-DE MUR LOMAN-MAZZIN'] GRADUATORIA DEFINITIVA INTERPELLO PROT. 8816 del 09/11/2026 PER n. 1 SUPPLENZA fino al 08/06/2027 SU",
+      "link": "https://www.portaleargo.it/albopretorio/online/#/SC27240/atti/4771253",
+      "tipo": "",
+      "scadenza": "",
+      "stable_id": "",
+      "data_rilevamento": "2026-12-17T07:02:35.671985",
+      "testo": "GRADUATORIA DEFINITIVA INTERPELLO PROT. 8816 del 09/11/2026 PER n. 1 SUPPLENZA fino al 08/06/2027 SU CLASSE DI CONCORSO EEEE – POSTO COMUNE DI SCUOLA PRIMARIA",
+      "rejection_reason": "codici_non_target"
+    },
+    {
+      "status": "wrong_codes",
+      "source": "argo_albo",
+      "title": "[I.C. 'FOSC-DE MUR LOMAN-MAZZIN'] GRADUATORIA PROVVISORIA INTERPELLO PROT. 8816 del 09/11/2026 PER n. 1 SUPPLENZA fino al 08/06/2027 S",
+      "link": "https://www.portaleargo.it/albopretorio/online/#/SC27240/atti/4766966",
+      "tipo": "",
+      "scadenza": "",
+      "stable_id": "",
+      "data_rilevamento": "2026-12-17T07:02:35.672016",
+      "testo": "GRADUATORIA PROVVISORIA INTERPELLO PROT. 8816 del 09/11/2026 PER n. 1 SUPPLENZA fino al 08/06/2027 SU CLASSE DI CONCORSO EEEE – POSTO COMUNE DI SCUOLA PRIMARIA",
+      "rejection_reason": "codici_non_target"
+    },
+    {
+      "status": "wrong_codes",
+      "source": "argo_albo",
+      "title": "[I.C. 'FOSC-DE MUR LOMAN-MAZZIN'] GRADUATORIA DEFINITIVA INTERPELLO PROT. 8454 del 29/10/2026 PER n. 1 SUPPLENZA fino al 30/11/2026 SU",
+      "link": "https://www.portaleargo.it/albopretorio/online/#/SC27240/atti/4742654",
+      "tipo": "",
+      "scadenza": "",
+      "stable_id": "",
+      "data_rilevamento": "2026-12-17T07:02:36.179081",
+      "testo": "GRADUATORIA DEFINITIVA INTERPELLO PROT. 8454 del 29/10/2026 PER n. 1 SUPPLENZA fino al 30/11/2026 SU CLASSE DI CONCORSO EEEE – POSTO COMUNE DI SCUOLA PRIMARIA",
+      "rejection_reason": "codici_non_target"
+    },
+    {
+      "status": "wrong_codes",
+      "source": "argo_albo",
+      "title": "[I.C. 'FOSC-DE MUR LOMAN-MAZZIN'] GRADUATORIA PROVVISORIA INTERPELLO PROT. 8454 del 29/10/2026 PER n. 1 SUPPLENZA fino al 30/11/2026 S",
+      "link": "https://www.portaleargo.it/albopretorio/online/#/SC27240/atti/4741984",
+      "tipo": "",
+      "scadenza": "",
+      "stable_id": "",
+      "data_rilevamento": "2026-12-17T07:02:36.179108",
+      "testo": "GRADUATORIA PROVVISORIA INTERPELLO PROT. 8454 del 29/10/2026 PER n. 1 SUPPLENZA fino al 30/11/2026 SU CLASSE DI CONCORSO EEEE – POSTO COMUNE DI SCUOLA PRIMARIA",
+      "rejection_reason": "codici_non_target"
+    }
+  ]
+}
