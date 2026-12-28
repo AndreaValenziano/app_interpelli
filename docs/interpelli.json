@@ -40,7 +40,7 @@
  {
   "title": "Interpello per n.1 supplenza al 30.06.2026 posto sostegno minorati psicofisici scuola primaria per n.12 ore settimanali ",
   "tipo": "SOSTEGNO PRIMARIA",
-  "scadenza": "",
+  "scadenza": "07/11/2025",
   "link": "https://www.btic8ap00t.edu.it/circolare/circolare-89-interpello-per-n-1-supplenza-al-30-06-2026-posto-sostegno-minorati-psicofisici-scuola-primaria-per-n-12-ore-settimanali/",
   "source": "istruzionebat_html",
   "stable_id": "e1a747bd0544e1ca2deb8c50a78ad20e222b2cdd43ca4384ec2bc47c0c5c4c30",
@@ -104,14 +104,19 @@
  {
   "title": "INTERPELLO PER N. 1 POSTO COMUNE SCUOLA INFANZIA – https://www.marianofermi.it/circolare/interpello-per-n-1-posto-comune",
   "tipo": "INFANZIA",
-  "scadenza": "",
+  "scadenza": "18/11/2025",
   "link": "https://www.marianofermi.it/circolare/interpello-per-n-1-posto-comune-scuola-infanzia/",
   "source": "istruzionebat_html",
   "stable_id": "8197cddec10d16e840dc6e859bb1f9eee4014a2e69ae26b629f4cf42df3a2a36",
   "data_rilevamento": "2026-12-28T18:02:16.267792",
   "testo": "INTERPELLO PER N. 1 POSTO COMUNE SCUOLA INFANZIA – https://www.marianofermi.it/circolare/interpello-per-n-1-posto-comune-scuola-infanzia/",
   "archiviato": false,
-  "dettagli": {}
+  "dettagli": {
+   "ora_scadenza": "11:00",
+   "periodo": "dal 19/11/2025 al 04/12/2025",
+   "ore": "25 h/sett",
+   "sede": "Istituto Comprensivo “Mariano – Fermi” Via Malpighi, 23 – Andria Tutti gli inter"
+  }
  },
  {
   "title": "Interpello nazionale per selezione di personale docente di scuola infanzia per supplenza breve e saltuaria su posto comu",
