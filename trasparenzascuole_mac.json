@@ -1,7 +1,16 @@
 {
- "aggiornato": "2026-12-29T00:03:03",
- "errori": [
-  "Bloccato da WAF Cloudflare su 8 scuole: 2 C.D. \"PROF. ARC. CAPUTI\", 1 C.D. \"DE AMICIS\" (TRANI), 2 C.D. \"MONS. PETRONELLI\", I.C. \"GIOVANNI XXIII-G.PASCOLI\", I.C. \"MUSTI - DIMICCOLI\", I.C. \"ROCCA-BOVIO-PALUMBO-D'ANN, I.C. DON MILANI-GARIBALDI-LEONE, IC DON P. UVA-BATTISTI-FERRARIS"
- ],
- "interpelli": []
+ "aggiornato": "2026-12-29T05:29:27",
+ "errori": [],
+ "interpelli": [
+  {
+   "testo": "Nuova pubblicazione 0000119 Pubblicato in data 28/12/2026 Protocollo 0008168/U del 28/12/2026 2 Oggetto: Avviso_interpello_primaria_EEEE-.pdf 28/12/2026 13/01/2027 Avvisi Dettagli",
+   "title": "[I.C. \"MUSTI - DIMICCOLI\"] Avviso_interpello_primaria_EEEE-.pdf",
+   "link": "https://www.trasparenzascuole.it/Public/APDPublic_ExtV2.aspx?CF=90091130725#atto-6b31c944-492d-4e8f-8706-31a89f18a6a6",
+   "tipo": "POSTO COMUNE PRIMARIA (EEEE)",
+   "scadenza": "",
+   "source": "trasparenzascuole_albo",
+   "stable_id": "fa39e8d2054ad443c01bddec22e6b5bcd62f0ad94b65c0dde7ce649aafd72892",
+   "data_rilevamento": "2026-12-29T05:13:49.019588"
+  }
+ ]
 }
