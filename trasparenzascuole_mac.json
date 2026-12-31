@@ -1,7 +1,8 @@
 {
- "aggiornato": "2026-12-31T19:30:32",
+ "aggiornato": "2026-12-31T20:02:48",
  "errori": [
-  "Bloccato da WAF Cloudflare su 1 scuole: IC DON P. UVA-BATTISTI-FERRARIS"
+  "HTTP 503 su 3 scuole: 2 C.D. \"PROF. ARC. CAPUTI\", 1 C.D. \"DE AMICIS\" (TRANI), 2 C.D. \"MONS. PETRONELLI\"",
+  "Bloccato da WAF Cloudflare su 5 scuole: I.C. \"GIOVANNI XXIII-G.PASCOLI\", I.C. \"MUSTI - DIMICCOLI\", I.C. \"ROCCA-BOVIO-PALUMBO-D'ANN, I.C. DON MILANI-GARIBALDI-LEONE, IC DON P. UVA-BATTISTI-FERRARIS"
  ],
  "interpelli": []
 }
