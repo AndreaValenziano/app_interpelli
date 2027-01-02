@@ -1,5 +1,7 @@
 {
- "aggiornato": "2027-01-02T06:21:46",
- "errori": [],
+ "aggiornato": "2027-01-02T07:26:59",
+ "errori": [
+  "Bloccato da WAF Cloudflare su 1 scuole: 2 C.D. \"PROF. ARC. CAPUTI\""
+ ],
  "interpelli": []
 }
