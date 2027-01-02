@@ -1,8 +1,8 @@
 {
- "aggiornato": "2027-01-02T02:20:17",
+ "aggiornato": "2027-01-02T02:52:32",
  "errori": [
-  "Bloccato da WAF Cloudflare su 3 scuole: 2 C.D. \"PROF. ARC. CAPUTI\", I.C. \"ROCCA-BOVIO-PALUMBO-D'ANN, I.C. DON MILANI-GARIBALDI-LEONE",
-  "HTTP 503 su 5 scuole: 1 C.D. \"DE AMICIS\" (TRANI), 2 C.D. \"MONS. PETRONELLI\", I.C. \"GIOVANNI XXIII-G.PASCOLI\", I.C. \"MUSTI - DIMICCOLI\", IC DON P. UVA-BATTISTI-FERRARIS"
+  "HTTP 503 su 1 scuole: 2 C.D. \"PROF. ARC. CAPUTI\"",
+  "Bloccato da WAF Cloudflare su 7 scuole: 1 C.D. \"DE AMICIS\" (TRANI), 2 C.D. \"MONS. PETRONELLI\", I.C. \"GIOVANNI XXIII-G.PASCOLI\", I.C. \"MUSTI - DIMICCOLI\", I.C. \"ROCCA-BOVIO-PALUMBO-D'ANN, I.C. DON MILANI-GARIBALDI-LEONE, IC DON P. UVA-BATTISTI-FERRARIS"
  ],
  "interpelli": []
 }
