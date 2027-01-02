@@ -1,0 +1,91 @@
+{
+  "run": {
+    "number": "6343",
+    "id": "53310905180",
+    "attempt": "1",
+    "event": "workflow_dispatch",
+    "url": "https://github.com/AndreaValenziano/app_interpelli/actions/runs/53310905180",
+    "started_at": "2027-01-02T14:31:10.555976",
+    "ended_at": "2027-01-02T14:33:23.710634"
+  },
+  "summary": {
+    "fetched_total": 5,
+    "notified": 0,
+    "already_seen": 1,
+    "expired": 2,
+    "wrong_codes": 2,
+    "by_source": {
+      "argo_albo": 5
+    },
+    "source_errors": 1
+  },
+  "source_errors": {
+    "istruzionebat_html": [
+      "Errore: HTTPSConnectionPool(host='www.istruzionebat.it', port=443): Max retries exceeded with url: /interpelli/a-s-2025-2026/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.istruzionebat.it', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+    ]
+  },
+  "notified": [],
+  "already_seen": [
+    {
+      "status": "already_seen",
+      "source": "argo_albo",
+      "title": "[I.C. 'FOSC-DE MUR LOMAN-MAZZIN'] Determina per individuazione docente per conferimento supplenza dal primo giorno di assenza del tito",
+      "link": "https://www.portaleargo.it/albopretorio/online/#/SC27240/atti/4796157",
+      "tipo": "SOSTEGNO PRIMARIA",
+      "scadenza": "",
+      "stable_id": "9abe2b999f5ab0caffa8c43ce9d61c3ce13721cd8d954b239fe883ea3eda1462",
+      "data_rilevamento": "2027-01-02T14:32:22.877439",
+      "testo": "Determina per individuazione docente per conferimento supplenza dal primo giorno di assenza del titolare tramite Interpello, posto sostegno di scuola primaria."
+    }
+  ],
+  "expired": [
+    {
+      "status": "expired",
+      "source": "argo_albo",
+      "title": "[6 C.D. \"GIRONDI\"] Interpello nazionale per n. 1 supplenza su classe di concorso AAAA Posto Comune Sc. Infanzia",
+      "link": "https://www.portaleargo.it/albopretorio/online/#/SE6206/atti/4809020",
+      "tipo": "POSTO COMUNE INFANZIA (AAAA)",
+      "scadenza": "30/11/2026",
+      "stable_id": "6b5cf71997beaed6129e1afea3a4594ca9e06c5d035f4ce220bfec97f178a3bd",
+      "data_rilevamento": "2027-01-02T14:32:17.393394",
+      "testo": "Interpello nazionale per n. 1 supplenza su classe di concorso AAAA Posto Comune Sc. Infanzia"
+    },
+    {
+      "status": "expired",
+      "source": "argo_albo",
+      "title": "[I.C. \"IANNUZZI-MONS. DI DONNA\"] INTERPELLO SU N. 4 POSTI NELLA SCUOLA PRIMARIA DI CUI 3 AL TERMINE DELLE LEZIONI N.1 DI SUPPLENZA BR",
+      "link": "https://www.portaleargo.it/albopretorio/online/#/SC27353/atti/4759301",
+      "tipo": "POSTO COMUNE PRIMARIA (EEEE)",
+      "scadenza": "07/11/2026",
+      "stable_id": "2fc1fbb5fcf56bfe5c42dec120e733a936fb89bc663acd340973b7c4cc0698e7",
+      "data_rilevamento": "2027-01-02T14:32:28.307233",
+      "testo": "INTERPELLO SU N. 4 POSTI NELLA SCUOLA PRIMARIA DI CUI 3 AL TERMINE DELLE LEZIONI N.1 DI SUPPLENZA BREVE E SALTUARIA. EEEE"
+    }
+  ],
+  "wrong_codes": [
+    {
+      "status": "wrong_codes",
+      "source": "argo_albo",
+      "title": "[I.C. 'FOSC-DE MUR LOMAN-MAZZIN'] GRADUATORIA DEFINITIVA INTERPELLO PROT. 9245 del 23/11/2026 - aspiranti disponibili per supplenze fi",
+      "link": "https://www.portaleargo.it/albopretorio/online/#/SC27240/atti/4822037",
+      "tipo": "",
+      "scadenza": "",
+      "stable_id": "",
+      "data_rilevamento": "2027-01-02T14:32:21.780832",
+      "testo": "GRADUATORIA DEFINITIVA INTERPELLO PROT. 9245 del 23/11/2026 - aspiranti disponibili per supplenze fino a 10 giorni – SCUOLA PRIMARIA ADEE EEEE",
+      "rejection_reason": "codici_non_target"
+    },
+    {
+      "status": "wrong_codes",
+      "source": "argo_albo",
+      "title": "[I.C. 'FOSC-DE MUR LOMAN-MAZZIN'] GRADUATORIA DEFINITIVA INTERPELLO PROT. 9245 del 23/11/2026 - aspiranti disponibili per supplenze fi",
+      "link": "https://www.portaleargo.it/albopretorio/online/#/SC27240/atti/4822033",
+      "tipo": "",
+      "scadenza": "",
+      "stable_id": "",
+      "data_rilevamento": "2027-01-02T14:32:22.157862",
+      "testo": "GRADUATORIA DEFINITIVA INTERPELLO PROT. 9245 del 23/11/2026 - aspiranti disponibili per supplenze fino a 10 giorni – SCUOLA DELL'INFANZIA ADEE EEEE",
+      "rejection_reason": "codici_non_target"
+    }
+  ]
+}
